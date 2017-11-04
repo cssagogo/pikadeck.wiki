@@ -12,6 +12,7 @@ Welcome to the pikadeck wiki!
 * https://www.npmjs.com/package/jspdf
 * http://rawgit.com/MrRio/jsPDF/master/docs/
 * https://www.npmjs.com/package/lazysizes
+* https://github.com/spatools/grunt-html-build
 
 
 ### Consider for later usage
