@@ -7,3 +7,4 @@ Welcome to the pikadeck wiki!
 * https://www.npmjs.com/package/store
 * https://www.npmjs.com/package/jspdf
 * http://rawgit.com/MrRio/jsPDF/master/docs/
+* https://www.npmjs.com/package/lazysizes
