@@ -1,5 +1,8 @@
 Welcome to the pikadeck wiki!
 
+### Methodologies
+* https://stackoverflow.com/questions/21099528/multiple-files-on-cdn-vs-one-file-locally
+
 
 ### Documentation
 * https://getbootstrap.com/
@@ -9,3 +12,7 @@ Welcome to the pikadeck wiki!
 * https://www.npmjs.com/package/jspdf
 * http://rawgit.com/MrRio/jsPDF/master/docs/
 * https://www.npmjs.com/package/lazysizes
+
+
+### Consider for later usage
+* http://kenwheeler.github.io/slick/
