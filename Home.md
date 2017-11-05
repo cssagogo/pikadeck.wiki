@@ -21,3 +21,4 @@ Welcome to the pikadeck wiki!
 ### Consider for later usage
 * http://kenwheeler.github.io/slick/
 * https://jekyllrb.com/docs/home/
+* https://www.staticgen.com/
