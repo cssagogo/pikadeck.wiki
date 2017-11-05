@@ -1,5 +1,8 @@
 Welcome to the pikadeck wiki!
 
+### Original Build
+* https://plnkr.co/edit/g8bYIof4hGel5nkSaRxn
+
 ### Methodologies
 * https://stackoverflow.com/questions/21099528/multiple-files-on-cdn-vs-one-file-locally
 
