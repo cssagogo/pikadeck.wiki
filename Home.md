@@ -22,3 +22,5 @@ Welcome to the pikadeck wiki!
 * http://kenwheeler.github.io/slick/
 * https://jekyllrb.com/docs/home/
 * https://www.staticgen.com/
+* https://streamdata.io/blog/exploring-riot-js-part1/
+* http://riotjs.com/
