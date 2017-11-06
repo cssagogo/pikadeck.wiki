@@ -25,3 +25,4 @@ Welcome to the pikadeck wiki!
 * https://streamdata.io/blog/exploring-riot-js-part1/
 * http://riotjs.com/
 * https://www.npmjs.com/package/grunt-concurrent
+* http://www.chartjs.org/samples/latest/
